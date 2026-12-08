@@ -15,6 +15,9 @@ build:
   number: 0
   script:
     - cargo-bundle-licenses --format yaml --output THIRDPARTY.yml
+    # Keep rustc's peak memory within the Linux runner budget.
+    - if: linux
+      then: export CARGO_PROFILE_PYTHON_RELEASE_LTO=off CARGO_PROFILE_PYTHON_RELEASE_CODEGEN_UNITS=16
     - ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
 requirements:
