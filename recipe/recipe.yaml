@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.14.7"
+  version: "0.14.8"
 
 package:
   name: polyglot-sql
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/polyglot-sql/polyglot_sql-${{ version }}.tar.gz
-  sha256: fcc7f693771e5c0e097131008621b9e7446812543ac302ccc3462cccd9e2502c
+  sha256: e8e9f90ac5f7bbce39a1dc399b5b50d317ea00398558eb1711e5f70184895750
 
 build:
   number: 0
