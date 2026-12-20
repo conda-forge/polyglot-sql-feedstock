@@ -11,5 +11,5 @@ provider:
 bot:
   automerge: version
   check_solvable: true
-  inspection: hint-all
+  inspection: hint
 conda_install_tool: pixi
